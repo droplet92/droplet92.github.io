@@ -7,39 +7,22 @@
     "serve": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint --ext .js,.vue src"
+    "lint": "eslint src"
   },
   "dependencies": {
-    "@element-plus/icons-vue": "^0.2.4",
+    "@element-plus/icons-vue": "^2.3.2",
     "@kalimahapps/vue-icons": "^1.4.0",
-    "element-plus": "^2.1.0",
-    "vue": "^3.0.0",
-    "vue-router": "4.1"
+    "element-plus": "^2.14.10",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
-    "eslint": "^10.16.0",
-    "eslint-plugin-vue": "^10.11.1",
-    "vite": "^8.3.4"
-  },
-  "eslintConfig": {
-    "root": true,
-    "env": {
-      "browser": true,
-      "node": true,
-      "es2022": true
-    },
-    "extends": [
-      "plugin:vue/essential",
-      "eslint:recommended"
-    ],
-    "parserOptions": {
-      "ecmaVersion": "latest",
-      "sourceType": "module"
-    },
-    "rules": {
-      "vue/multi-word-component-names": "off"
-    }
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "vite": "^8.4.4"
   },
   "browserslist": [
     "> 1%",
