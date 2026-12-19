@@ -1,1 +1,8 @@
 node_modules/
+/.vscode/settings.json
+
+/pemn/cocos2d/
+/pemn/win32-build/
+/pemn/**/*.aps
+/pemn/hello.mp4
+/pemn/hello.web.mp4
